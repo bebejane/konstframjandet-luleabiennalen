@@ -62,9 +62,9 @@ export default async function Partners({ params }: PageProps<'/[locale]/[year]/p
 				{allPartners.map(({ id, image, slug }) => (
 					<Card key={id}>
 						<Thumbnail
-							slug={`/partners/${slug}`}
+							//slug={`/partners`}
 							image={image as FileField}
-							zoomOutOnHover={true}
+							zoomOutOnHover={false}
 							year={year}
 						/>
 					</Card>

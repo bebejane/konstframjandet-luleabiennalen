@@ -12,6 +12,8 @@
 		}
 	}
 	&.nolink {
+		pointer-events: none;
+		cursor: default;
 		&:hover {
 			.imageWrap .border {
 				border-width: 0px;

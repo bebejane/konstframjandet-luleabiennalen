@@ -1,77 +1,47 @@
 [
   {
+    "__typename": "YearRecord",
+    "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/EgLOJPHUSFuov5jQBsI8HQ/edit",
     "id": "EgLOJPHUSFuov5jQBsI8HQ",
     "title": "2027",
     "participantName": "Medverkande",
-    "introExhibitions": "Utställningarna pågår 5 mars–3 maj 2027. ",
+    "introExhibitions": "Utställningarna pågår 5 mars–22 maj 2027. ",
     "slug": "2027",
     "theme": "Luleåbiennalen",
     "image": {
-      "id": "RRfgYwrdREO90jzslSo3fw",
+      "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/EgLOJPHUSFuov5jQBsI8HQ/edit",
+      "id": "Xxgn8Fr-SVmIMG2LVKSCJw",
       "mimeType": "image/png",
-      "url": "https://www.datocms-assets.com/95303/1749474145-aktuellt-logga-datum.png",
+      "url": "https://www.datocms-assets.com/95303/1786020256-hemsida-ring-ny.png",
       "title": null,
       "alt": null,
-      "height": 3643,
-      "width": 4556,
+      "height": 4115,
+      "width": 5788,
       "responsiveImage": {
-        "src": "https://www.datocms-assets.com/95303/1749474145-aktuellt-logga-datum.png?auto=format",
-        "width": 4556,
-        "height": 3643,
+        "src": "https://www.datocms-assets.com/95303/1786020256-hemsida-ring-ny.png?auto=format",
+        "width": 5788,
+        "height": 4115,
         "alt": null,
         "title": null,
-        "base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAoHBwgHBg4ICAgLEwoODQ0NDRgRDh0VFg0NFx8ZGBYfFhUdHyslGikoHRUWJDUlKC0vMjIyGSI4PTcwPCsxMi8BCgsLDg4PFhANHDsmFhwvLy8vLy87Ly8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vL//AABEIABQAGAMBIgACEQEDEQH/xAAYAAEAAwEAAAAAAAAAAAAAAAAAAwQFB//EAB4QAAIBBAMBAAAAAAAAAAAAAAACAQMREiEEBRMy/8QAGAEAAgMAAAAAAAAAAAAAAAAAAAEDBAb/xAAXEQEBAQEAAAAAAAAAAAAAAAABABEh/9oADAMBAAIRAxEAPwDpzPSidtBDNXiZ7dbkbcFqk/RTbpXapf0MeBV1bSWrxstPAKVLqWR9uAwn207kEVG9rX0ARQ0sNOQADZl//9k=",
-        "sizes": "(max-width: 4556px) 100vw, 4556px"
+        "base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAoHBwgHBgoIFAgXFQoLDhgQFRgOFx0VERYYHhMZGBYWFhUaHysjGh0oHSEWJDUlKC0vMjIyGSI4PTcwPCsxMi8BCgsLDg0OHBAQHDsoIiU7Oy8vLzI7LzUyLzUvOzUvLy8vLzU1Ly8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vL//AABEIABIAGAMBIgACEQEDEQH/xAAaAAEAAQUAAAAAAAAAAAAAAAAABQECAwYH/8QAIxAAAQIFAwUAAAAAAAAAAAAAAAECAxESITEEBRMGMkFCRP/EABgBAQADAQAAAAAAAAAAAAAAAAIDBAcA/8QAHhEAAgIABwAAAAAAAAAAAAAAAAECAwQFERIhMkH/2gAMAwEAAhEDEQA/AOjJEh3dVgjIe9addz4avMiQTSsWbZ5IJvTqJvHLVaczOcvhU48kdjlqbJEWFZ1WQWRdIxWo2eAG2qrexJyKe5T6UAKuD9OmZHdwABb3Ykf/2Q==",
+        "sizes": "(max-width: 5788px) 100vw, 5788px"
       }
     },
-    "imageEn": {
-      "id": "Qc0wrYGtTCaYOjyDiZr0YA",
-      "mimeType": "image/png",
-      "url": "https://www.datocms-assets.com/95303/1749474485-aktuellt-eng-logga-datum.png",
-      "title": null,
-      "alt": null,
-      "height": 3659,
-      "width": 4556,
-      "responsiveImage": {
-        "src": "https://www.datocms-assets.com/95303/1749474485-aktuellt-eng-logga-datum.png?auto=format",
-        "width": 4556,
-        "height": 3659,
-        "alt": null,
-        "title": null,
-        "base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAoHBwgHBhMICAgLFgoVDg0PDg0PFh0OFg0PFxMZGBYfFhUdHysjGh0oHSEWJDUlKC0vMjIyGSI4PTcwPCsxMi8BCgsLDg0OHA0NHDsmFhw1Ly8vLzU7Ly8vLy8vNS8vLy8vLzUvLy81Ly8vLy8vLzUvLy8vLy8vLy8vLy8vLy8vL//AABEIABQAGAMBIgACEQEDEQH/xAAYAAEAAwEAAAAAAAAAAAAAAAAAAwQFB//EAB0QAAICAgMBAAAAAAAAAAAAAAACAQMRIQQFEzL/xAAYAQACAwAAAAAAAAAAAAAAAAAAAQMEBv/EABYRAQEBAAAAAAAAAAAAAAAAAAEAEf/aAAwDAQACEQMRAD8A6cz1Z3MEM3cSH265I7OE1k/RSbpHa3PoY8Cr62mtvGZtNAKVXUtW23AYRraUSRejeuMgERNpIaZYABMv/9k=",
-        "sizes": "(max-width: 4556px) 100vw, 4556px"
-      }
-    },
+    "imageEn": null,
     "color": {
-      "hex": "#CEFF6F",
-      "red": 206,
+      "hex": "#D9FF00",
+      "red": 217,
       "green": 255
     },
     "backgroundColor": {
-      "hex": "#CEFF6F",
-      "red": 206,
-      "green": 255
+      "hex": "#ECECEC",
+      "red": 236,
+      "green": 236
     },
     "background": [],
     "loadingImage": [
       {
-        "id": "avyqJfb2Q7CX8B33KQKj9Q",
-        "mimeType": "image/png",
-        "url": "https://www.datocms-assets.com/95303/1749714461-laddningsbild-1.png",
-        "title": null,
-        "alt": null,
-        "height": 1236,
-        "width": 1697,
-        "responsiveImage": {
-          "src": "https://www.datocms-assets.com/95303/1749714461-laddningsbild-1.png?ar64=Mzoy&auto=format&fit=crop&q=80&w=800",
-          "width": 800,
-          "height": 533,
-          "alt": null,
-          "title": null,
-          "base64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAQCAMAAAA7+k+nAAAA1VBMVEUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUrJyUhN2qWAAAAR3RSTlMAAQIDBAUGCAkKCwwNDxARExQVFhcYGRscHR4fICEiIyQlJygqKywtLjAxMjM0NTY3Ozw9Pj9AQ0RFRkhJSktNUVJTVFlaXMvHjo8AAACeSURBVHjaZdDbDsMgCAZgwFNX0/d/0a6rIDh302nLjfn5EiJ4+Jej2q7g//0YUYs+Ia2R1B/1DmnLkarHXWcIecsBzTXdJ8BXXtdAApWLjBDTkhaPZDH4CUIvcuCcdzSOcuR6ISD2qSP00MwQVNVsBDORqtCq9HcCLiWgB/6chafvMhJqbHzsx23zAo1/8Nb7SUqTAHLK84hsfe96xS+pq00hrmRg3gAAAABJRU5ErkJggg=="
-        }
-      },
-      {
+        "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/EgLOJPHUSFuov5jQBsI8HQ/edit",
         "id": "Kn2Jaqz7QAycMDdFiAAh-A",
         "mimeType": "image/png",
         "url": "https://www.datocms-assets.com/95303/1749714461-laddningsbild-4.png",
@@ -89,6 +59,7 @@
         }
       },
       {
+        "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/EgLOJPHUSFuov5jQBsI8HQ/edit",
         "id": "T0FT6q4xSsugANfse3Nf-A",
         "mimeType": "image/png",
         "url": "https://www.datocms-assets.com/95303/1749714461-laddningsbild-3.png",
@@ -106,6 +77,7 @@
         }
       },
       {
+        "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/EgLOJPHUSFuov5jQBsI8HQ/edit",
         "id": "BA-s9uQfTL2Chg02El16FQ",
         "mimeType": "image/png",
         "url": "https://www.datocms-assets.com/95303/1749714461-laddningsbild-5.png",
@@ -123,6 +95,7 @@
         }
       },
       {
+        "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/EgLOJPHUSFuov5jQBsI8HQ/edit",
         "id": "Dml97ClPQX-VTIsEOBnqRQ",
         "mimeType": "image/png",
         "url": "https://www.datocms-assets.com/95303/1749714461-laddningsbild-2.png",
@@ -140,10 +113,128 @@
         }
       }
     ],
-    "fundedBy": [],
+    "fundedBy": [
+      {
+        "id": "cVArHQSuRnSB87-qmgd3Kg",
+        "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/EgLOJPHUSFuov5jQBsI8HQ/edit",
+          "id": "PWzwJ6qVRcmdY89v3gI4Nw",
+          "mimeType": "image/png",
+          "url": "https://www.datocms-assets.com/95303/1760430055-2027-lulea-kommun-logga-png.png",
+          "title": null,
+          "alt": null,
+          "height": 720,
+          "width": 1072,
+          "responsiveImage": {
+            "src": "https://www.datocms-assets.com/95303/1760430055-2027-lulea-kommun-logga-png.png?ar64=Mzoy&auto=format&fit=clamp&q=70",
+            "width": 1072,
+            "height": 720,
+            "alt": null,
+            "title": null,
+            "base64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAARCAYAAADHeGwwAAADRUlEQVR42lVU0XLcNgwECeruHGfiZNqZtMnk/1/61n5Pn9uZOLbPvpNEEmB3IdWe2IOjRBFY7AJE+ePPv8Tdpfcu1puYmaQxRDXL8XCQm9MRdtLj8fillHInIglnX9Za/1mWZZ6XVWpt0t34SXIpUsoEK5KzSuEP/3LO4rCM4ATgOy0lWM4f8m6MgjXh/4Jvc5zZ/XBYsC+ve7CiQEqWhN8FhvxfGagWwfcT1s9Zy29I5mMko/Iuq7mqXrH3oupwTQFAn6y6rQSYykEs25bpngGRCLBRnSDN9A2ZfAXtAECkp66eVG3R4n8jvkvyjQECF91kCoACnbO9AViyACiBPn3Ggd9xGHb4qiUYJGT7vthwLXYp5s/m8i8K+coAfmQuyhrAEdoblY0iJQIMx8d80DLdwT5pOfySy/QrAD5RRh+pZPUrsr2HVB9Ux3fAWjBgYCXAxBhkM6EGGTXY60AtWWTNCDIdEOSUst5A13cpl1seTHk0PPP9JmU7JR2HJD5LFBY1jTrsXZTYRQyc2QWQkuvWER0vyAoKJ8WRTGlIMQ20SMDwWbKEJdlUoDEmfAhYQJcVkq2J9mcCjFR9yGxDrratMw4s+JbNx9pdKrRvNgaMaxQnupA5OsVA7NJQnLhoONGxGrxYAwIm8zMa4KxmT8n0DMAJ+9q6vcAu1Wyu3VescB0B4OwmHTIQj7xLxQ12dBFvcm+8zR0MosjM4gk0HyHjA5jdoe9xRUbB2fPS2nmtuNGtXSMGASgJFUj0zcSRstQaWXNMtNYCgAzYw+ZO5g+we0jxHnsQDwCtvyxrfVzqeob/pTGxuP0o6i4TgRSKlHmtMX9+BuDhBNmwL+MBzvfQ4BYMHAym1vtlXdcHzCGwqJcKABCIG1zgiwiblnyf13WXCAOLAAaJ/A0AERfYD7DBeNgAINF1AQCMAKOGrGwglQm+pG3/A1CinwD2GsTwcxZ7sBkeEfmWe3ibINECvyfYMwCk9TcGnAOeUnQRLia6iEExalngbWTvRU7bhcPYJNiM88/ICG0dDFDjBmlagwHAtq7zEQVm/w+ODXYRg0eRY7VYB+cKA3va98DIfUWMFQDYsrWbr9zfzGISYJrFu+6tzyn9H+HmhRPwE4czAAAAAElFTkSuQmCC",
+            "sizes": "(max-width: 46.24em) 100vw, 50vw"
+          }
+        },
+        "url": ""
+      },
+      {
+        "id": "Rheh4i0UTZSxxCHG03uO3Q",
+        "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/EgLOJPHUSFuov5jQBsI8HQ/edit",
+          "id": "NY6izBvWR5udYFy9wJdHFg",
+          "mimeType": "image/png",
+          "url": "https://www.datocms-assets.com/95303/1760430066-2027-region-norrbotten-logga-png.png",
+          "title": null,
+          "alt": null,
+          "height": 720,
+          "width": 1072,
+          "responsiveImage": {
+            "src": "https://www.datocms-assets.com/95303/1760430066-2027-region-norrbotten-logga-png.png?ar64=Mzoy&auto=format&fit=clamp&q=70",
+            "width": 1072,
+            "height": 720,
+            "alt": null,
+            "title": null,
+            "base64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAARCAMAAADwppwCAAAAsVBMVEUPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLMPbLO6QNXcAAAAO3RSTlMAAgMEBQYHCAkLDA0OEBITFRcYGhscHh8hIiMkJSYnKCkqKywtLjAxMjM0NTY3ODk6Ozw9Pj9AQ0RGR8np8g0AAAB8SURBVHjavZC9CsNADIP9owsECnn/xwwUOtzJru/SDh26xoNB/kAShvwZ3AUMJhHMH/BQd7hLMKKISiY5RuDwhg2mQfICwd6Z2K21zax0RtRdJxgMvJy1XcpgAtUyXVanOtAukAvkisOzGrSZMaWY6fTKT93evyXJO3/1BgFFUQvV61O7AAAAAElFTkSuQmCC",
+            "sizes": "(max-width: 46.24em) 100vw, 50vw"
+          }
+        },
+        "url": ""
+      },
+      {
+        "id": "UYldZg1dR6uBs0D5f8kLbA",
+        "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/EgLOJPHUSFuov5jQBsI8HQ/edit",
+          "id": "ZP3XdQ8nSCCTfHyWvBm3YQ",
+          "mimeType": "image/png",
+          "url": "https://www.datocms-assets.com/95303/1760430089-2027-kulturradet-logga-png.png",
+          "title": null,
+          "alt": null,
+          "height": 720,
+          "width": 1072,
+          "responsiveImage": {
+            "src": "https://www.datocms-assets.com/95303/1760430089-2027-kulturradet-logga-png.png?ar64=Mzoy&auto=format&fit=clamp&q=70",
+            "width": 1072,
+            "height": 720,
+            "alt": null,
+            "title": null,
+            "base64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAARCAMAAADwppwCAAAAvVBMVEUfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxkfGxmvENQTAAAAP3RSTlMAAQIDBAYHCAkLDA0PERMUFhgZGhscHR4fISIjJCUmJygpKissLS4vMDEzNDY3ODk6Oz0+P0BBQkNERUZISkwukzsgAAAAbUlEQVR42r2QMRKEMAwDBajhCfz/bxQ8gCqxkOO5q0J3c0rj8dpSxlwlzMTAXMTvwKZ5Cg+FIoTFgivXyo8WUAIsStC6GxB3aIwY5ELzG4Nsnw37Sn3IzuKl7Bcoo6iMExWWJNS/9+H9h5O8gQfW6mG4xw9YuAAAAABJRU5ErkJggg==",
+            "sizes": "(max-width: 46.24em) 100vw, 50vw"
+          }
+        },
+        "url": ""
+      },
+      {
+        "id": "Mctgtx6xT5-3UiwERvN49w",
+        "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/EgLOJPHUSFuov5jQBsI8HQ/edit",
+          "id": "LNBTa706SGmCOCAJKedBIg",
+          "mimeType": "image/png",
+          "url": "https://www.datocms-assets.com/95303/1708616486-konstnarsnamnden-logo-2024.png",
+          "title": null,
+          "alt": null,
+          "height": 760,
+          "width": 1342,
+          "responsiveImage": {
+            "src": "https://www.datocms-assets.com/95303/1708616486-konstnarsnamnden-logo-2024.png?ar64=Mzoy&auto=format&fit=clamp&q=70",
+            "width": 1342,
+            "height": 760,
+            "alt": null,
+            "title": null,
+            "base64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAOCAMAAAACJixMAAAAtFBMVEUaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjAaLjCIOBo0AAAAPHRSTlMAAQIDBAUGCAkKCwwNDg8QERMVFhcYGRobHB0eHyAhIiUmKSorLjEzNDg7PT5AQkdISUpLT1NUWFlaW12MRmErAAAAeklEQVR42q2QuQ7CQAxE7V1TbJeW//83WioUEh/DbDoiKJAYN5afPD5Mvsh+B0NVpdLrDK6zjnzu6443sIigEMN99YC0JpJU2SDIunjrnUC10SCyYCWgmDEKygYclvaYVpXBGVxA++w4rO4ThG9bnra6iQL14Y7820teZx9Setbn1WgAAAAASUVORK5CYII=",
+            "sizes": "(max-width: 46.24em) 100vw, 50vw"
+          }
+        },
+        "url": ""
+      },
+      {
+        "id": "I6UOOOPbSkuXOja4hfFs2w",
+        "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/EgLOJPHUSFuov5jQBsI8HQ/edit",
+          "id": "GJ7yWggpRwqcpMoEdplhvA",
+          "mimeType": "image/png",
+          "url": "https://www.datocms-assets.com/95303/1793357984-langmanska.png",
+          "title": null,
+          "alt": null,
+          "height": 457,
+          "width": 554,
+          "responsiveImage": {
+            "src": "https://www.datocms-assets.com/95303/1793357984-langmanska.png?ar64=Mzoy&auto=format&fit=clamp&q=70",
+            "width": 554,
+            "height": 457,
+            "alt": null,
+            "title": null,
+            "base64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAUCAMAAACgaw2xAAAAt1BMVEVYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFJYVFLG4/WnAAAAPXRSTlMAAQIDBAUGBwgJCgsMDQ4PEBESExQVFhcYGRobHB0eHyAhIiMkJSYnKCkqKywtLi8wMTIzNDU2Nzg5Ojs8adtCBAAAAHpJREFUeNrNkMEKw0AIRJ1doYde+v9fWcgpoGPUZAkUei31+N7OiKvyZfQ/BDAASNBO8UiQk2wJNzOnvpqPokt4i2eCeWY6FmTyFKMS8xIDImQ9pe4oPq+uId3lpG5A8XuJ0FniLatpLYkUQa1Su08RCIOfl0ej3/3uAS3lPngVLcGHAAAAAElFTkSuQmCC",
+            "sizes": "(max-width: 46.24em) 100vw, 50vw"
+          }
+        },
+        "url": ""
+      }
+    ],
     "fullOpacity": true
   },
   {
+    "__typename": "YearRecord",
+    "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/106479816/edit",
     "id": "106479816",
     "title": "2024",
     "participantName": "Medverkande",
@@ -151,6 +242,7 @@
     "slug": "2024",
     "theme": "Luleåbiennalen – På tröskeln till 1:1",
     "image": {
+      "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/106479816/edit",
       "id": "QuFMYj7hSSKsEpXSQep9VQ",
       "mimeType": "image/png",
       "url": "https://www.datocms-assets.com/95303/1727853508-lb24-bg-01-1.png",
@@ -169,6 +261,7 @@
       }
     },
     "imageEn": {
+      "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/106479816/edit",
       "id": "YDxavBQQRXqc5ngvudWtgA",
       "mimeType": "image/png",
       "url": "https://www.datocms-assets.com/95303/1727853508-lb24-bg-02-1.png",
@@ -202,6 +295,8 @@
     "fullOpacity": null
   },
   {
+    "__typename": "YearRecord",
+    "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/65893327/edit",
     "id": "65893327",
     "title": "2022",
     "participantName": "Medverkande",
@@ -209,6 +304,7 @@
     "slug": "2022",
     "theme": "Luleåbiennalen – Konst & hantverk",
     "image": {
+      "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/65893327/edit",
       "id": "37014531",
       "mimeType": "image/jpeg",
       "url": "https://www.datocms-assets.com/95303/1679991049-lb22-pattern.jpg",
@@ -243,6 +339,7 @@
       {
         "id": "106457060",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/65893327/edit",
           "id": "43547816",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1682539017-lk_logo_1rad_svv.png",
@@ -265,6 +362,7 @@
       {
         "id": "106457061",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/65893327/edit",
           "id": "W8G0rMMCRkOBUylK7VAdVA",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1723033644-sorbyn-sundsnas-hembygdsforening-logo.png",
@@ -287,6 +385,7 @@
       {
         "id": "106457062",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/65893327/edit",
           "id": "43547792",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1682538884-region-norrbotten.png",
@@ -309,6 +408,7 @@
       {
         "id": "106457063",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/65893327/edit",
           "id": "U1Oj1r5CRy2HYGLVoo948A",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1723033640-resurscentrum-for-konst-logo.png",
@@ -331,6 +431,7 @@
       {
         "id": "106457064",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/65893327/edit",
           "id": "43547995",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1682539504-nordisk_kulturfond_black_rgb.png",
@@ -353,6 +454,7 @@
       {
         "id": "106457065",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/65893327/edit",
           "id": "43547949",
           "mimeType": "image/gif",
           "url": "https://www.datocms-assets.com/95303/1682539295-kulturradet_logo-2.gif",
@@ -375,6 +477,7 @@
       {
         "id": "106457066",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/65893327/edit",
           "id": "43548630",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1682585209-konstnarsnamndens-logotyp-for-webb-med-svart-text-1.png",
@@ -397,6 +500,7 @@
       {
         "id": "106457067",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/65893327/edit",
           "id": "43548631",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1706099880-konstframjandet-logo-2024.png",
@@ -420,6 +524,8 @@
     "fullOpacity": null
   },
   {
+    "__typename": "YearRecord",
+    "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/66074832/edit",
     "id": "66074832",
     "title": "2020",
     "participantName": "Konstnärer",
@@ -427,6 +533,7 @@
     "slug": "2020",
     "theme": "Luleåbiennalen – Tiden på jorden",
     "image": {
+      "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/66074832/edit",
       "id": "43529725",
       "mimeType": "image/png",
       "url": "https://www.datocms-assets.com/95303/1681463713-2020.png",
@@ -457,6 +564,7 @@
     },
     "background": [
       {
+        "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/66074832/edit",
         "id": "30432203",
         "mimeType": "image/png",
         "url": "https://www.datocms-assets.com/95303/1678264405-back.png",
@@ -477,6 +585,7 @@
     ],
     "loadingImage": [
       {
+        "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/66074832/edit",
         "id": "43545122",
         "mimeType": "image/png",
         "url": "https://www.datocms-assets.com/95303/1682519373-lb20-spiraler-1.png",
@@ -494,6 +603,7 @@
         }
       },
       {
+        "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/66074832/edit",
         "id": "43548140",
         "mimeType": "image/png",
         "url": "https://www.datocms-assets.com/95303/1682540702-lb20-spiraler-8.png",
@@ -511,6 +621,7 @@
         }
       },
       {
+        "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/66074832/edit",
         "id": "43545141",
         "mimeType": "image/png",
         "url": "https://www.datocms-assets.com/95303/1682519534-lb20-spiraler-9.png",
@@ -532,6 +643,7 @@
       {
         "id": "106455343",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/66074832/edit",
           "id": "43547816",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1682539017-lk_logo_1rad_svv.png",
@@ -554,6 +666,7 @@
       {
         "id": "106455344",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/66074832/edit",
           "id": "43547949",
           "mimeType": "image/gif",
           "url": "https://www.datocms-assets.com/95303/1682539295-kulturradet_logo-2.gif",
@@ -576,6 +689,7 @@
       {
         "id": "106455345",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/66074832/edit",
           "id": "43547792",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1682538884-region-norrbotten.png",
@@ -598,6 +712,7 @@
       {
         "id": "106455346",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/66074832/edit",
           "id": "43547995",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1682539504-nordisk_kulturfond_black_rgb.png",
@@ -620,6 +735,7 @@
       {
         "id": "106455347",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/66074832/edit",
           "id": "43548006",
           "mimeType": "image/jpeg",
           "url": "https://www.datocms-assets.com/95303/1682539588-sparbanken_nord_pos.jpg",
@@ -642,6 +758,7 @@
       {
         "id": "106455348",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/66074832/edit",
           "id": "43548033",
           "mimeType": "image/jpeg",
           "url": "https://www.datocms-assets.com/95303/1682539799-sahalogo.jpg",
@@ -665,6 +782,8 @@
     "fullOpacity": null
   },
   {
+    "__typename": "YearRecord",
+    "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/69710843/edit",
     "id": "69710843",
     "title": "2018",
     "participantName": "Konstnärer",
@@ -672,6 +791,7 @@
     "slug": "2018",
     "theme": "Luleåbiennalen – Tidjord",
     "image": {
+      "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/69710843/edit",
       "id": "43529705",
       "mimeType": "image/png",
       "url": "https://www.datocms-assets.com/95303/1681463540-18.png",
@@ -702,6 +822,7 @@
     },
     "background": [
       {
+        "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/69710843/edit",
         "id": "30432203",
         "mimeType": "image/png",
         "url": "https://www.datocms-assets.com/95303/1678264405-back.png",
@@ -722,6 +843,7 @@
     ],
     "loadingImage": [
       {
+        "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/69710843/edit",
         "id": "30432200",
         "mimeType": "image/png",
         "url": "https://www.datocms-assets.com/95303/1678264170-loading_1.png",
@@ -739,6 +861,7 @@
         }
       },
       {
+        "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/69710843/edit",
         "id": "30432199",
         "mimeType": "image/png",
         "url": "https://www.datocms-assets.com/95303/1678264245-loading_2.png",
@@ -756,6 +879,7 @@
         }
       },
       {
+        "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/69710843/edit",
         "id": "30432198",
         "mimeType": "image/png",
         "url": "https://www.datocms-assets.com/95303/1678264263-loading_3.png",
@@ -777,6 +901,7 @@
       {
         "id": "106455249",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/69710843/edit",
           "id": "43547792",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1682538884-region-norrbotten.png",
@@ -799,6 +924,7 @@
       {
         "id": "106455250",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/69710843/edit",
           "id": "43547816",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1682539017-lk_logo_1rad_svv.png",
@@ -821,6 +947,7 @@
       {
         "id": "106455251",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/69710843/edit",
           "id": "43547928",
           "mimeType": "image/jpeg",
           "url": "https://www.datocms-assets.com/95303/1682539245-sv-postkod.jpg",
@@ -843,6 +970,7 @@
       {
         "id": "106455252",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/69710843/edit",
           "id": "43547949",
           "mimeType": "image/gif",
           "url": "https://www.datocms-assets.com/95303/1682539295-kulturradet_logo-2.gif",
@@ -866,6 +994,8 @@
     "fullOpacity": null
   },
   {
+    "__typename": "YearRecord",
+    "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/106479417/edit",
     "id": "106479417",
     "title": "2013",
     "participantName": "Konstnärer",
@@ -873,6 +1003,7 @@
     "slug": "2013",
     "theme": "X-Border Biennial",
     "image": {
+      "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/106479417/edit",
       "id": "43554472",
       "mimeType": "image/png",
       "url": "https://www.datocms-assets.com/95303/1683125495-xborder.png",
@@ -903,6 +1034,7 @@
     },
     "background": [
       {
+        "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/106479417/edit",
         "id": "54964282",
         "mimeType": "image/jpeg",
         "url": "https://www.datocms-assets.com/95303/1686694349-lukaradojeviclb13_1.jpg",
@@ -921,6 +1053,7 @@
         }
       },
       {
+        "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/106479417/edit",
         "id": "54950605",
         "mimeType": "image/jpeg",
         "url": "https://www.datocms-assets.com/95303/1686692148-strijdomvandermarwelb13_1.jpg",
@@ -939,6 +1072,7 @@
         }
       },
       {
+        "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/106479417/edit",
         "id": "54964276",
         "mimeType": "image/jpeg",
         "url": "https://www.datocms-assets.com/95303/1686693674-patrikqvistlb13_1.jpg",
@@ -962,6 +1096,7 @@
       {
         "id": "114644753",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/106479417/edit",
           "id": "46850126",
           "mimeType": "image/jpeg",
           "url": "https://www.datocms-assets.com/95303/1684328050-kolarctic-enpi-cbc-logo.jpg",
@@ -984,6 +1119,7 @@
       {
         "id": "114644754",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/106479417/edit",
           "id": "43547816",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1682539017-lk_logo_1rad_svv.png",
@@ -1006,6 +1142,7 @@
       {
         "id": "114644755",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/106479417/edit",
           "id": "43547949",
           "mimeType": "image/gif",
           "url": "https://www.datocms-assets.com/95303/1682539295-kulturradet_logo-2.gif",
@@ -1028,6 +1165,7 @@
       {
         "id": "114644756",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/106479417/edit",
           "id": "46851231",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1684328318-nll_2rad.png",
@@ -1050,6 +1188,7 @@
       {
         "id": "114644757",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/106479417/edit",
           "id": "46851246",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1684328561-university-of-lapland.png",
@@ -1072,6 +1211,7 @@
       {
         "id": "114644758",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/106479417/edit",
           "id": "46851253",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1684335954-2013_severomorsk.png",
@@ -1094,6 +1234,7 @@
       {
         "id": "114644759",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/106479417/edit",
           "id": "46851255",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1684328623-qh_lule.png",
@@ -1117,6 +1258,8 @@
     "fullOpacity": null
   },
   {
+    "__typename": "YearRecord",
+    "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/200673486/edit",
     "id": "200673486",
     "title": "2011",
     "participantName": "Konstnärer",
@@ -1124,6 +1267,7 @@
     "slug": "2011",
     "theme": "LAB11",
     "image": {
+      "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/200673486/edit",
       "id": "75184715",
       "mimeType": "image/jpeg",
       "url": "https://www.datocms-assets.com/95303/1696516539-huttel-hb-besk.jpg",
@@ -1158,6 +1302,7 @@
       {
         "id": "ZLJTiyjrQJKiWh2MRNRfyQ",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/200673486/edit",
           "id": "M-HzfFmfTZSm5SJPPa0hcg",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1704893470-luleakommun_logo.png",
@@ -1180,6 +1325,7 @@
       {
         "id": "ELVUNsrIQtCo-VPI2bzNLA",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/200673486/edit",
           "id": "43547792",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1682538884-region-norrbotten.png",
@@ -1202,6 +1348,7 @@
       {
         "id": "JDl1twtyRZGWzZdp7WYVtg",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/200673486/edit",
           "id": "43547949",
           "mimeType": "image/gif",
           "url": "https://www.datocms-assets.com/95303/1682539295-kulturradet_logo-2.gif",
@@ -1224,6 +1371,7 @@
       {
         "id": "Zm_ExNPgTNaFW2aFToX9UA",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/200673486/edit",
           "id": "OrE8oim0S-OWQATa5B-JeQ",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1731502451-lansstyrelsen.png",
@@ -1246,6 +1394,7 @@
       {
         "id": "Dzqr9cm5RxKLuiEqJD-bPw",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/200673486/edit",
           "id": "RESqX8hAQJWltG32XXX70w",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1731502451-lakarjouren.png",
@@ -1268,6 +1417,7 @@
       {
         "id": "OEYo7c08Sr6GW8HCqxqXIg",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/200673486/edit",
           "id": "UsFBZnSyT3mCKL1EapHxRQ",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1731502452-lulebo-png.png",
@@ -1290,6 +1440,7 @@
       {
         "id": "WxAdLKxiQoKvU6_REu-vnA",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/200673486/edit",
           "id": "AWG9vM-JR_eTL0DxnYE_2Q",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1731502451-maf-arkitektkontor.png",
@@ -1312,6 +1463,7 @@
       {
         "id": "Bb8bjWVZQs-QyHApELzT1Q",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/200673486/edit",
           "id": "AVW942T4TSqJYjI7lsWUwg",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1731502451-brogaraget.png",
@@ -1334,6 +1486,7 @@
       {
         "id": "ZE_nxgUVSnSRs5YfD9dL9g",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/200673486/edit",
           "id": "OIw0Me_tQXiCUGFYikbfXQ",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1731502451-kronan.png",
@@ -1356,6 +1509,7 @@
       {
         "id": "AE7jtGIgQoOPQLimsyglNA",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/200673486/edit",
           "id": "X8gY5dzqQO6iUCCJ6U0oyg",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1731502451-quality-hotell-lulea.png",
@@ -1378,6 +1532,7 @@
       {
         "id": "LkNjO5QjRj6D6W0ZuYmftQ",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/200673486/edit",
           "id": "OiKiaXkNQumdqWLG1SdspA",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1731502452-arbetsformedlingen.png",
@@ -1400,6 +1555,7 @@
       {
         "id": "aBf1U4vqS8-xKEs6SXErDw",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/200673486/edit",
           "id": "IYANv-crQuqvom6QIR0fkg",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1731502452-samsung_logo-svg.png",
@@ -1422,6 +1578,7 @@
       {
         "id": "QHYJLsDrQoWSLcOvRwLCCw",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/200673486/edit",
           "id": "VCLUzqRBRKOZ4z7FQsJ1BQ",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1731502451-reklamcentra.png",
@@ -1444,6 +1601,7 @@
       {
         "id": "FB3YZc1lTQCa7wiJAqRi5w",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/200673486/edit",
           "id": "HZqMm5dwTt2nfYmuAUBE0w",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1731502614-kalles.png",
@@ -1466,6 +1624,7 @@
       {
         "id": "QQ8Jjp7EQE2qLDUJvFEUTA",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/200673486/edit",
           "id": "JqiTmG6bRYqEpbM4KMUrpQ",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1731502614-wsp.png",
@@ -1488,6 +1647,7 @@
       {
         "id": "KdHhaUL8SP2-YloIn5K7Lg",
         "logo": {
+          "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/200673486/edit",
           "id": "MUdAPqAdTTiRlwPKubsWig",
           "mimeType": "image/png",
           "url": "https://www.datocms-assets.com/95303/1731502614-benq-png.png",
@@ -1511,6 +1671,8 @@
     "fullOpacity": null
   },
   {
+    "__typename": "YearRecord",
+    "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/cYzf-dpIRBulGzVSsF9UoA/edit",
     "id": "cYzf-dpIRBulGzVSsF9UoA",
     "title": "2009",
     "participantName": "Konstnärer",
@@ -1518,6 +1680,7 @@
     "slug": "2009",
     "theme": "LAB09",
     "image": {
+      "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/cYzf-dpIRBulGzVSsF9UoA/edit",
       "id": "XR2dikLvRdKiOGaWZpVNVA",
       "mimeType": "image/png",
       "url": "https://www.datocms-assets.com/95303/1744876440-2009-1.png",
@@ -1552,6 +1715,8 @@
     "fullOpacity": null
   },
   {
+    "__typename": "YearRecord",
+    "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/TvYmLgiHTQqI9wVGnFjmeQ/edit",
     "id": "TvYmLgiHTQqI9wVGnFjmeQ",
     "title": "2007",
     "participantName": "Konstnärer",
@@ -1559,6 +1724,7 @@
     "slug": "2007",
     "theme": "Luleå sommarbiennal 2007",
     "image": {
+      "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/TvYmLgiHTQqI9wVGnFjmeQ/edit",
       "id": "JXd0M9PkSdGr-ZWR7unQYw",
       "mimeType": "image/jpeg",
       "url": "https://www.datocms-assets.com/95303/1744876103-yasam-sasmazer-all-mine.jpg",
@@ -1593,6 +1759,8 @@
     "fullOpacity": null
   },
   {
+    "__typename": "YearRecord",
+    "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/XH_Fx40eTmaM0f2i4pfuPQ/edit",
     "id": "XH_Fx40eTmaM0f2i4pfuPQ",
     "title": "2006",
     "participantName": "Konstnärer",
@@ -1600,6 +1768,7 @@
     "slug": "2006",
     "theme": "Luleå vinterbiennal 2006",
     "image": {
+      "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/XH_Fx40eTmaM0f2i4pfuPQ/edit",
       "id": "MI-gzE_gTMSLoRcREBc2jA",
       "mimeType": "image/jpeg",
       "url": "https://www.datocms-assets.com/95303/1744875959-gardiner.jpg",
@@ -1634,6 +1803,8 @@
     "fullOpacity": null
   },
   {
+    "__typename": "YearRecord",
+    "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/O60GJIPnR5-f5xzy1tnmUw/edit",
     "id": "O60GJIPnR5-f5xzy1tnmUw",
     "title": "2005",
     "participantName": "Konstnärer",
@@ -1641,6 +1812,7 @@
     "slug": "2005",
     "theme": "Luleå sommarbiennal 2005",
     "image": {
+      "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/O60GJIPnR5-f5xzy1tnmUw/edit",
       "id": "GQXeKAjIRR-5WHc94x_HGA",
       "mimeType": "image/jpeg",
       "url": "https://www.datocms-assets.com/95303/1774439347-virtuall-wall2.jpg",
@@ -1675,6 +1847,8 @@
     "fullOpacity": null
   },
   {
+    "__typename": "YearRecord",
+    "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/QCuJ3tRUTsS4LOc_BQDELQ/edit",
     "id": "QCuJ3tRUTsS4LOc_BQDELQ",
     "title": "2004",
     "participantName": "Konstnärer",
@@ -1682,6 +1856,7 @@
     "slug": "2004",
     "theme": "Luleå vinterbiennal 2004",
     "image": {
+      "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/QCuJ3tRUTsS4LOc_BQDELQ/edit",
       "id": "Nnt-8gW8RmWb5JZwn3ISQg",
       "mimeType": "image/png",
       "url": "https://www.datocms-assets.com/95303/1744876826-cornelia-conrads-pc-8-edited.png",
@@ -1716,6 +1891,8 @@
     "fullOpacity": null
   },
   {
+    "__typename": "YearRecord",
+    "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/W8FHOduSSpeO4hqt86j-Rg/edit",
     "id": "W8FHOduSSpeO4hqt86j-Rg",
     "title": "2003",
     "participantName": "Konstnärer",
@@ -1723,6 +1900,7 @@
     "slug": "2003",
     "theme": "Luleå sommarbiennal 2003",
     "image": {
+      "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/W8FHOduSSpeO4hqt86j-Rg/edit",
       "id": "NwehD11aTa-2COhSshlHCg",
       "mimeType": "image/jpeg",
       "url": "https://www.datocms-assets.com/95303/1744875417-dam-pa-strand.jpg",
@@ -1757,6 +1935,8 @@
     "fullOpacity": null
   },
   {
+    "__typename": "YearRecord",
+    "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/X9piQk3uQIOLKabgZvRhiA/edit",
     "id": "X9piQk3uQIOLKabgZvRhiA",
     "title": "2002",
     "participantName": "Konstnärer",
@@ -1764,6 +1944,7 @@
     "slug": "2002",
     "theme": "Luleå vinterbiennal 2002",
     "image": {
+      "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/X9piQk3uQIOLKabgZvRhiA/edit",
       "id": "I9QXCGA2Q6SZ_g9cHNyHdg",
       "mimeType": "image/jpeg",
       "url": "https://www.datocms-assets.com/95303/1744875354-kemal-i-vaken.jpg",
@@ -1798,6 +1979,8 @@
     "fullOpacity": null
   },
   {
+    "__typename": "YearRecord",
+    "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/KVoj4uaJR0Wg70iP9ox3ZA/edit",
     "id": "KVoj4uaJR0Wg70iP9ox3ZA",
     "title": "2000",
     "participantName": "Konstnärer",
@@ -1805,6 +1988,7 @@
     "slug": "2000",
     "theme": "Luleå vinterbiennal 2000",
     "image": {
+      "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/KVoj4uaJR0Wg70iP9ox3ZA/edit",
       "id": "bXUS8_CnTH-IlHwT6Rn3Rw",
       "mimeType": "image/tiff",
       "url": "https://www.datocms-assets.com/95303/1744874464-2000-1.tiff",
@@ -1839,6 +2023,8 @@
     "fullOpacity": null
   },
   {
+    "__typename": "YearRecord",
+    "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/QASFQfT7SRahhmFxFyP90Q/edit",
     "id": "QASFQfT7SRahhmFxFyP90Q",
     "title": "1998",
     "participantName": "Konstnärer",
@@ -1846,6 +2032,7 @@
     "slug": "1998",
     "theme": "ARcTic Festival Luleå 1998",
     "image": {
+      "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/QASFQfT7SRahhmFxFyP90Q/edit",
       "id": "eyRRtKzgSpypr-SKH6Xnlg",
       "mimeType": "image/tiff",
       "url": "https://www.datocms-assets.com/95303/1744874354-archangelsk.tiff",
@@ -1880,6 +2067,8 @@
     "fullOpacity": null
   },
   {
+    "__typename": "YearRecord",
+    "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/bWLEqAF8QKStg9eb3Q2l7Q/edit",
     "id": "bWLEqAF8QKStg9eb3Q2l7Q",
     "title": "1996",
     "participantName": "Konstnärer",
@@ -1887,6 +2076,7 @@
     "slug": "1996",
     "theme": "ARcTic Festival Luleå 1996",
     "image": {
+      "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/bWLEqAF8QKStg9eb3Q2l7Q/edit",
       "id": "bh0Bz3WXTsKiEKG02KLm-g",
       "mimeType": "image/png",
       "url": "https://www.datocms-assets.com/95303/1744874710-1996-x.png",
@@ -1921,6 +2111,8 @@
     "fullOpacity": null
   },
   {
+    "__typename": "YearRecord",
+    "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/AMg3C8FsRAOdMxtfdZpVKg/edit",
     "id": "AMg3C8FsRAOdMxtfdZpVKg",
     "title": "1994",
     "participantName": "Konstnärer",
@@ -1928,6 +2120,7 @@
     "slug": "1994",
     "theme": "ARcTic Festival Luleå 1994",
     "image": {
+      "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/AMg3C8FsRAOdMxtfdZpVKg/edit",
       "id": "48407109",
       "mimeType": "image/jpeg",
       "url": "https://www.datocms-assets.com/95303/1685103259-skridskodrom.jpg",
@@ -1962,6 +2155,8 @@
     "fullOpacity": null
   },
   {
+    "__typename": "YearRecord",
+    "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/BmnsIUs6SES-olKIRN5XNA/edit",
     "id": "BmnsIUs6SES-olKIRN5XNA",
     "title": "1992",
     "participantName": "Konstnärer",
@@ -1969,6 +2164,7 @@
     "slug": "1992",
     "theme": "ARcTic Festival Luleå 1992",
     "image": {
+      "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/BmnsIUs6SES-olKIRN5XNA/edit",
       "id": "P5eBHkcWQJG-ZV7NGLlgMg",
       "mimeType": "image/png",
       "url": "https://www.datocms-assets.com/95303/1744804666-1992-12-edited.png",
@@ -2003,6 +2199,8 @@
     "fullOpacity": null
   },
   {
+    "__typename": "YearRecord",
+    "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/c6LMra3-Qsy92RbQV_gflA/edit",
     "id": "c6LMra3-Qsy92RbQV_gflA",
     "title": "1991",
     "participantName": "Konstnärer",
@@ -2010,6 +2208,7 @@
     "slug": "1991",
     "theme": "ARcTic Festival Luleå 1991",
     "image": {
+      "_editingUrl": "https://luleabiennalen.admin.datocms.com/editor/item_types/981178/items/c6LMra3-Qsy92RbQV_gflA/edit",
       "id": "FDxtQUOOSO2j3T-gUPGT3Q",
       "mimeType": "image/png",
       "url": "https://www.datocms-assets.com/95303/1744805037-1991-1-edited.png",

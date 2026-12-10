@@ -61,12 +61,11 @@ export default function Thumbnail({
 		}
 	}, [year]);
 
-	if (!slug) return null;
-
 	const showLoadingImages =
 		loadingImages && loadingImages?.length > 0 && !archive && !loaded && loadingImageIndex !== null;
 
-	const href = year ? `/${year.title}${slug}` : slug;
+	const href = year ? `/${year.title}${slug ?? ''}` : slug;
+
 	return (
 		<Link
 			href={href as any}

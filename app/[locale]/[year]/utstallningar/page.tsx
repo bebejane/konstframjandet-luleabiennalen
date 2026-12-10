@@ -25,7 +25,7 @@ export default async function Exhibition({ params }: PageProps<'/[locale]/[year]
 		all: true,
 	});
 	const t = await getTranslations();
-	console.log({ locale: locale as SiteLocale, yearId: year.id });
+
 	return (
 		<>
 			<PageHeader title={t('Menu.exhibitions')} year={year} route='/[year]/utstallningar' />
