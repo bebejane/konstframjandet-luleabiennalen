@@ -78,6 +78,10 @@ function getYear(yearId: string): string {
 }
 
 export default {
+	i18n: {
+		locales,
+		defaultLocale,
+	},
 	route: async (item, locale) => getRoute(item, locale) ?? null,
 	routes: {
 		start: async (item, locale) => [getInternalPath('/', locale)],
@@ -105,9 +109,8 @@ export default {
 			}),
 			...(await getItemReferenceRoutes(item)),
 		],
-		news: async (item, locale) => [getRoute(item, locale), ...(await getItemReferenceRoutes(item))],
-		project: async (item, locale) => [
-			getRoute(item, locale),
+		news: async (item, locale) => [
+			getInternalPath('/nyheter', locale),
 			...(await getItemReferenceRoutes(item)),
 		],
 		participant: async (item, locale) => [

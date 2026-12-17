@@ -5801,6 +5801,12 @@ type UploadCreatedAtFilter = {
   neq?: InputMaybe<Scalars['DateTime']['input']>;
 };
 
+/** Specifies how to filter by default custom data */
+type UploadCustomDataFilter = {
+  /** Filter uploads with the default custom data present (neither null, nor an empty object) */
+  isPresent?: InputMaybe<Scalars['BooleanType']['input']>;
+};
+
 /** Specifies how to filter by filename */
 type UploadFilenameFilter = {
   /** Filter uploads based on a regular expression */
@@ -5819,6 +5825,7 @@ type UploadFilter = {
   basename?: InputMaybe<UploadBasenameFilter>;
   colors?: InputMaybe<UploadColorsFilter>;
   copyright?: InputMaybe<UploadCopyrightFilter>;
+  customData?: InputMaybe<UploadCustomDataFilter>;
   filename?: InputMaybe<UploadFilenameFilter>;
   format?: InputMaybe<UploadFormatFilter>;
   height?: InputMaybe<UploadHeightFilter>;
