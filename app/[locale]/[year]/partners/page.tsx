@@ -57,22 +57,21 @@ export default async function Partners({ params }: PageProps<'/[locale]/[year]/p
 				</>
 			)}
 
-			<h2 className={s.head}>Partners</h2>
-			<CardContainer>
-				{allPartners.map(({ id, image, slug }) => (
-					<Card key={id}>
-						<Thumbnail
-							//slug={`/partners`}
-							image={image as FileField}
-							zoomOutOnHover={false}
-							year={year}
-						/>
-					</Card>
-				))}
-			</CardContainer>
+			<section className={s.logos}>
+				<h2 className={s.head}>Partners</h2>
+				<ul>
+					{allPartners.map(({ id, image, slug }) => (
+						<li key={id}>
+							{image?.responsiveImage && (
+								<Image data={image.responsiveImage} className={s.image} objectFit={'contain'} />
+							)}
+						</li>
+					))}
+				</ul>
+			</section>
 
 			{financiers?.fundedBy && financiers?.fundedBy.length > 0 && (
-				<section className={s.financiers}>
+				<section className={s.logos}>
 					<h2 className={s.head}>{t('Partners.supportedBy')}</h2>
 					<ul>
 						{financiers.fundedBy.map(({ id, url, logo }) => (

@@ -1,50 +1,48 @@
-.financiers {
-  margin-top: var(--space);
+.logos {
+	margin-top: var(--space);
 
-  ul {
-    display: flex;
-    flex-direction: row;
-    justify-content: center;
-    flex-wrap: wrap;
-    list-style: none;
-    padding: 0;
-    margin-top: -1rem;
+	ul {
+		display: flex;
+		flex-direction: row;
+		justify-content: center;
+		flex-wrap: wrap;
+		list-style: none;
+		padding: 0;
+		margin-top: -1rem;
 
-    @include mq($until: tablet) {
-      padding-right: calc(0.5 * var(--outer-margin));
-      padding-left: calc(0.5 * var(--outer-margin));
-    }
+		@include mq($until: tablet) {
+			padding-right: calc(0.5 * var(--outer-margin));
+			padding-left: calc(0.5 * var(--outer-margin));
+		}
 
-    li {
-      margin-right: 1rem;
-      margin-top: 1rem;
+		li {
+			margin-right: 1rem;
+			margin-top: 1rem;
 
-      &:last-child {
-        margin-right: 0;
-      }
+			&:last-child {
+				margin-right: 0;
+			}
 
+			.image {
+				aspect-ratio: 4/4;
+				max-height: 6rem;
 
-      .image {
-        aspect-ratio: 4/4;
-        max-height: 6rem;
-
-        @include mq($until: tablet) {
-          max-height: 4rem;
-        }
-      }
-
-    }
-  }
+				@include mq($until: tablet) {
+					max-height: 4rem;
+				}
+			}
+		}
+	}
 }
 
 h2.head {
-  width: 100%;
-  text-align: center;
-  border-bottom: 1px solid var(--black);
-  padding-bottom: var(--small-space);
-  margin-bottom: var(--space);
+	width: 100%;
+	text-align: center;
+	border-bottom: 1px solid var(--black);
+	padding-bottom: var(--small-space);
+	margin-bottom: var(--space);
 
-  &.locations {
-    scroll-margin-top: var(--space);
-  }
+	&.locations {
+		scroll-margin-top: var(--space);
+	}
 }
